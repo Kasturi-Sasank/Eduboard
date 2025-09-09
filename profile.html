@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>EduBoard – Profile</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm sticky-top" aria-label="Top Navigation">
+            <a class="navbar-brand brand-logo font-weight-bold" href="index.html" aria-label="EduBoard home">
+                <span class="brand-mark" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span>
+                <span class="brand-text">EduBoard</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#topNavbarSupportedContent" aria-controls="topNavbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="topNavbarSupportedContent">
+                <ul class="navbar-nav mr-auto"></ul>
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item mr-3">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-secondary" type="button" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+                    </li>
+                    <li class="nav-item d-flex align-items-center">
+                        <img src="https://i.pravatar.cc/40?img=8" class="rounded-circle mr-2" alt="Student avatar" width="36" height="36">
+                        <span class="navbar-text font-weight-medium">Alex Johnson</span>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="dashboard-wrapper d-flex">
+        <nav class="sidebar bg-white border-right" aria-label="Sidebar Navigation">
+            <div class="sidebar-header d-flex align-items-center justify-content-between px-3 py-3 border-bottom">
+                <h2 class="h6 mb-0 text-secondary">Menu</h2>
+                <button class="btn btn-sm btn-outline-primary d-lg-none" type="button" data-toggle="collapse" data-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle sidebar">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="collapse d-lg-block" id="sidebarMenu">
+                <ul class="nav flex-column py-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-tachometer-alt mr-2"></i> Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="subjects.html"><i class="fas fa-book mr-2"></i> Subjects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="attendance.html"><i class="fas fa-user-check mr-2"></i> Attendance</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="profile.html" aria-current="page"><i class="fas fa-id-badge mr-2"></i> Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="fas fa-cog mr-2"></i> Settings</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="content flex-fill" role="main">
+            <section class="container-fluid py-4">
+                <div class="row">
+                    <section class="col-lg-4 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body text-center">
+                                <img src="https://i.pravatar.cc/140?img=8" class="rounded-circle mb-3" alt="Profile photo" width="120" height="120">
+                                <h5 class="mb-1">Alex Johnson</h5>
+                                <p class="text-muted mb-2">Computer Science Undergraduate</p>
+                                <div class="d-flex justify-content-center small text-left">
+                                    <div class="mr-3">
+                                        <div class="text-muted">Roll No</div>
+                                        <div class="font-weight-600">CS19B045</div>
+                                    </div>
+                                    <div>
+                                        <div class="text-muted">Institute</div>
+                                        <div class="font-weight-600">ABC Institute of Technology</div>
+                                    </div>
+                                </div>
+                                <hr>
+                                <div class="text-left small">
+                                    <div class="mb-2"><i class="far fa-envelope mr-2"></i><a href="mailto:alex.johnson@example.edu">alex.johnson@example.edu</a></div>
+                                    <div class="mb-2"><i class="fas fa-phone-alt mr-2"></i>+1 (555) 014-2256</div>
+                                    <div><i class="fas fa-map-marker-alt mr-2"></i>San Jose, CA</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="col-lg-8 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-header bg-white d-flex align-items-center justify-content-between">
+                                <h5 class="mb-0">Activity & Timeline</h5>
+                            </div>
+                            <div class="card-body">
+                                <ul class="list-unstyled mb-0">
+                                    <li class="media mb-4">
+                                        <div class="mr-3"><span class="badge badge-soft-success">Today</span></div>
+                                        <div class="media-body">Submitted OS Lab report on time.</div>
+                                    </li>
+                                    <li class="media mb-4">
+                                        <div class="mr-3"><span class="badge badge-soft-primary">Yesterday</span></div>
+                                        <div class="media-body">Scored 18/20 in Algorithms quiz.</div>
+                                    </li>
+                                    <li class="media mb-4">
+                                        <div class="mr-3"><span class="badge badge-soft-info">Last Week</span></div>
+                                        <div class="media-body">Attended DBMS workshop hosted by ACM.</div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="row">
+                    <section class="col-12 mb-4">
+                        <div class="card shadow-sm skills-card">
+                            <div class="card-header bg-white d-flex align-items-center justify-content-between">
+                                <h5 class="mb-0">Skills</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-3">Data Structures <div class="progress"><div class="progress-bar bg-primary" style="width: 80%" data-pct="80%"></div></div></div>
+                                <div class="mb-3">Operating Systems <div class="progress"><div class="progress-bar bg-success" style="width: 70%" data-pct="70%"></div></div></div>
+                                <div class="mb-3">DBMS <div class="progress"><div class="progress-bar bg-info" style="width: 65%" data-pct="65%"></div></div></div>
+                                <div>Computer Networks <div class="progress"><div class="progress-bar bg-warning" style="width: 55%" data-pct="55%"></div></div></div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="py-4 text-center text-muted small">
+        <span>&copy; <span id="year"></span> EduBoard. All rights reserved.</span>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        var body = document.body; var saved = localStorage.getItem('eduboard-theme'); if (saved === 'dark') body.classList.add('theme-dark');
+        var themeBtn = document.getElementById('themeToggle'); if (saved === 'dark') themeBtn.classList.add('active');
+        function setIcon(){ var i = themeBtn.querySelector('i'); if (body.classList.contains('theme-dark')) { i.classList.remove('fa-sun'); i.classList.add('fa-moon'); } else { i.classList.remove('fa-moon'); i.classList.add('fa-sun'); }}
+        setIcon();
+        themeBtn.addEventListener('click', function(){ body.classList.toggle('theme-dark'); themeBtn.classList.toggle('active'); localStorage.setItem('eduboard-theme', body.classList.contains('theme-dark') ? 'dark' : 'light'); setIcon(); });
+        var backBtn = document.createElement('button'); backBtn.id='backToTop'; backBtn.innerHTML='<i class="fas fa-arrow-up"></i>'; document.body.appendChild(backBtn);
+        backBtn.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+        window.addEventListener('scroll', function(){ if (window.pageYOffset > 300) backBtn.classList.add('show'); else backBtn.classList.remove('show'); });
+    </script>
+</body>
+</html>
+
+

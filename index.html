@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>EduBoard – Student Progress Dashboard</title>
+    <!-- Bootstrap 4.5 CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header / Top Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm sticky-top" aria-label="Top Navigation">
+            <a class="navbar-brand brand-logo font-weight-bold" href="#" aria-label="EduBoard home">
+                <span class="brand-mark" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span>
+                <span class="brand-text">EduBoard</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#topNavbarSupportedContent" aria-controls="topNavbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="topNavbarSupportedContent">
+                <ul class="navbar-nav mr-auto">
+                    <!-- Intentionally left blank for spacing/alignment -->
+                </ul>
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item mr-3">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-secondary" type="button" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+                    </li>
+                    <li class="nav-item mr-3">
+                        <a class="nav-link" href="#" aria-label="Notifications">
+                            <i class="far fa-bell"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item d-flex align-items-center">
+                        <img src="https://i.pravatar.cc/40?img=8" class="rounded-circle mr-2" alt="Student avatar" width="36" height="36">
+                        <span class="navbar-text font-weight-medium">Alex Johnson</span>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="dashboard-wrapper d-flex">
+        <!-- Sidebar -->
+        <nav class="sidebar bg-white border-right" aria-label="Sidebar Navigation">
+            <div class="sidebar-header d-flex align-items-center justify-content-between px-3 py-3 border-bottom">
+                <h2 class="h6 mb-0 text-secondary">Menu</h2>
+                <button class="btn btn-sm btn-outline-primary d-lg-none" type="button" data-toggle="collapse" data-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle sidebar">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <div class="collapse d-lg-block" id="sidebarMenu">
+                <ul class="nav flex-column py-2">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#" aria-current="page"><i class="fas fa-tachometer-alt mr-2"></i> Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="subjects.html"><i class="fas fa-book mr-2"></i> Subjects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="attendance.html"><i class="fas fa-user-check mr-2"></i> Attendance</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profile.html"><i class="fas fa-id-badge mr-2"></i> Profile</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="settings.html"><i class="fas fa-cog mr-2"></i> Settings</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="content flex-fill" role="main">
+            <section class="container-fluid py-4">
+                <!-- Overview Cards -->
+                <section class="row" aria-label="Student Overview">
+                    <article class="col-sm-6 col-lg-3 mb-4">
+                        <div class="card stat-card shadow-sm h-100">
+                            <div class="card-body d-flex align-items-center">
+                                <div class="stat-icon bg-primary-soft text-primary mr-3">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1 text-muted">GPA</h6>
+                                    <div class="h4 mb-0">3.82</div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-3 mb-4">
+                        <div class="card stat-card shadow-sm h-100">
+                            <div class="card-body d-flex align-items-center">
+                                <div class="stat-icon bg-success-soft text-success mr-3">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1 text-muted">Attendance</h6>
+                                    <div class="h4 mb-0">92%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-3 mb-4">
+                        <div class="card stat-card shadow-sm h-100">
+                            <div class="card-body d-flex align-items-center">
+                                <div class="stat-icon bg-warning-soft text-warning mr-3">
+                                    <i class="fas fa-tasks"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1 text-muted">Assignments Due</h6>
+                                    <div class="h4 mb-0">4</div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-3 mb-4">
+                        <div class="card stat-card shadow-sm h-100">
+                            <div class="card-body d-flex align-items-center">
+                                <div class="stat-icon bg-info-soft text-info mr-3">
+                                    <i class="fas fa-layer-group"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1 text-muted">Total Credits</h6>
+                                    <div class="h4 mb-0">22</div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+
+                <div class="row">
+                    <!-- Progress Table -->
+                    <section class="col-lg-8 mb-4" aria-label="Subject Progress">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-header bg-white d-flex align-items-center justify-content-between">
+                                <h5 class="mb-0">Progress by Subject</h5>
+                                <span id="subjects"></span>
+                            </div>
+                            <div class="card-body p-0">
+                                <div class="table-responsive">
+                                    <table class="table table-hover mb-0">
+                                        <thead class="thead-light">
+                                            <tr>
+                                                <th scope="col">Subject</th>
+                                                <th scope="col" style="width: 40%">Completion</th>
+                                                <th scope="col">Grade</th>
+                                                <th scope="col">Attendance</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <th scope="row">Data Structures</th>
+                                                <td>
+                                                    <div class="progress" aria-label="Data Structures completion" style="height: 10px;">
+                                                        <div class="progress-bar bg-primary" role="progressbar" style="width: 78%;" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"></div>
+                                                    </div>
+                                                </td>
+                                                <td><span class="badge badge-soft-primary">A</span></td>
+                                                <td>95%</td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">Operating Systems</th>
+                                                <td>
+                                                    <div class="progress" aria-label="Operating Systems completion" style="height: 10px;">
+                                                        <div class="progress-bar bg-success" role="progressbar" style="width: 64%;" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100"></div>
+                                                    </div>
+                                                </td>
+                                                <td><span class="badge badge-soft-success">A-</span></td>
+                                                <td>90%</td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">Database Systems</th>
+                                                <td>
+                                                    <div class="progress" aria-label="Database Systems completion" style="height: 10px;">
+                                                        <div class="progress-bar bg-info" role="progressbar" style="width: 52%;" aria-valuenow="52" aria-valuemin="0" aria-valuemax="100"></div>
+                                                    </div>
+                                                </td>
+                                                <td><span class="badge badge-soft-info">B+</span></td>
+                                                <td>88%</td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">Discrete Mathematics</th>
+                                                <td>
+                                                    <div class="progress" aria-label="Discrete Mathematics completion" style="height: 10px;">
+                                                        <div class="progress-bar bg-warning" role="progressbar" style="width: 40%;" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                                                    </div>
+                                                </td>
+                                                <td><span class="badge badge-soft-warning">B</span></td>
+                                                <td>85%</td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">Computer Networks</th>
+                                                <td>
+                                                    <div class="progress" aria-label="Computer Networks completion" style="height: 10px;">
+                                                        <div class="progress-bar bg-danger" role="progressbar" style="width: 30%;" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
+                                                    </div>
+                                                </td>
+                                                <td><span class="badge badge-soft-danger">B-</span></td>
+                                                <td>80%</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Upcoming Deadlines -->
+                    <section class="col-lg-4 mb-4" aria-label="Upcoming Deadlines">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-header bg-white d-flex align-items-center justify-content-between">
+                                <h5 class="mb-0">Upcoming Deadlines</h5>
+                            </div>
+                            <div class="card-body">
+                                <ul class="list-unstyled mb-0 deadlines-list">
+                                    <li class="media align-items-center py-2">
+                                        <div class="date-badge mr-3" aria-hidden="true">
+                                            <span class="date-badge__day">12</span>
+                                            <span class="date-badge__mon">Sep</span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">OS Lab Report</h6>
+                                            <small class="text-muted">Submit via portal • 11:59 PM</small>
+                                        </div>
+                                    </li>
+                                    <li class="media align-items-center py-2">
+                                        <div class="date-badge mr-3" aria-hidden="true">
+                                            <span class="date-badge__day">16</span>
+                                            <span class="date-badge__mon">Sep</span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">DBMS Assignment 3</h6>
+                                            <small class="text-muted">Chapter 5 Exercises</small>
+                                        </div>
+                                    </li>
+                                    <li class="media align-items-center py-2">
+                                        <div class="date-badge mr-3" aria-hidden="true">
+                                            <span class="date-badge__day">21</span>
+                                            <span class="date-badge__mon">Sep</span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Networks Quiz</h6>
+                                            <small class="text-muted">Covers Chapters 1–3</small>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="row">
+                    <!-- Profile Card -->
+                    <section class="col-lg-6 mb-4" id="profile" aria-label="Student Profile">
+                        <article class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center">
+                                    <img src="https://i.pravatar.cc/80?img=8" class="rounded-circle mr-3" alt="Student profile avatar" width="72" height="72">
+                                    <div class="media-body">
+                                        <h5 class="mt-0 mb-1">Alex Johnson</h5>
+                                        <p class="text-muted mb-0">Computer Science Undergraduate</p>
+                                    </div>
+                                </div>
+                                <hr>
+                                <div class="row small">
+                                    <div class="col-sm-6 mb-2">
+                                        <span class="text-muted d-block">Roll No</span>
+                                        <span class="font-weight-600">CS19B045</span>
+                                    </div>
+                                    <div class="col-sm-6 mb-2">
+                                        <span class="text-muted d-block">Email</span>
+                                        <a href="mailto:alex.johnson@example.edu" class="font-weight-600">alex.johnson@example.edu</a>
+                                    </div>
+                                    <div class="col-sm-6 mb-2">
+                                        <span class="text-muted d-block">College</span>
+                                        <span class="font-weight-600">ABC Institute of Technology</span>
+                                    </div>
+                                    <div class="col-sm-6 mb-2">
+                                        <span class="text-muted d-block">Department</span>
+                                        <span class="font-weight-600">Computer Science</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </section>
+
+                    <!-- Attendance Summary -->
+                    <section class="col-lg-6 mb-4" id="attendance" aria-label="Attendance Summary">
+                        <article class="card shadow-sm h-100">
+                            <div class="card-header bg-white">
+                                <h5 class="mb-0">Attendance Summary</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="row align-items-center">
+                                    <div class="col-6">
+                                        <div class="display-4 text-success">92%</div>
+                                        <p class="text-muted mb-0">This semester</p>
+                                    </div>
+                                    <div class="col-6">
+                                        <ul class="list-unstyled small mb-0">
+                                            <li class="d-flex align-items-center mb-2">
+                                                <span class="legend-dot bg-success mr-2"></span> Present: 112 days
+                                            </li>
+                                            <li class="d-flex align-items-center mb-2">
+                                                <span class="legend-dot bg-warning mr-2"></span> Excused: 5 days
+                                            </li>
+                                            <li class="d-flex align-items-center">
+                                                <span class="legend-dot bg-danger mr-2"></span> Absent: 4 days
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </section>
+                </div>
+
+                
+            </section>
+        </main>
+    </div>
+
+    <footer class="py-4 text-center text-muted small">
+        <span>&copy; <span id="year"></span> EduBoard. All rights reserved.</span>
+    </footer>
+
+    <!-- Required JS for Bootstrap 4.5 Navbar/Collapse -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        // Set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor){
+          anchor.addEventListener('click', function(e){
+            var target = document.querySelector(this.getAttribute('href'));
+            if (target) { e.preventDefault(); target.scrollIntoView({behavior:'smooth'}); }
+          });
+        });
+        // Theme toggle with persistence
+        var body = document.body;
+        var saved = localStorage.getItem('eduboard-theme');
+        if (saved === 'dark') { body.classList.add('theme-dark'); }
+        var themeBtn = document.getElementById('themeToggle');
+        if (saved === 'dark') themeBtn.classList.add('active');
+        var themeIcon = themeBtn.querySelector('i');
+        function setIcon() {
+          if (body.classList.contains('theme-dark')) {
+            themeIcon.classList.remove('fa-sun');
+            themeIcon.classList.add('fa-moon');
+            themeBtn.setAttribute('aria-label','Switch to light mode');
+            themeBtn.setAttribute('title','Light mode');
+          } else {
+            themeIcon.classList.remove('fa-moon');
+            themeIcon.classList.add('fa-sun');
+            themeBtn.setAttribute('aria-label','Switch to dark mode');
+            themeBtn.setAttribute('title','Dark mode');
+          }
+        }
+        setIcon();
+        themeBtn.addEventListener('click', function(){
+          body.classList.toggle('theme-dark');
+          themeBtn.classList.toggle('active');
+          themeBtn.classList.add('toggle-pulse');
+          setTimeout(function(){ themeBtn.classList.remove('toggle-pulse'); }, 600);
+          // transition flash ripple
+          var ripple = document.createElement('span');
+          ripple.style.position = 'absolute';
+          ripple.style.width = ripple.style.height = '6px';
+          ripple.style.left = '50%'; ripple.style.top = '50%';
+          ripple.style.transform = 'translate(-50%,-50%)';
+          ripple.style.borderRadius = '50%';
+          ripple.style.background = 'rgba(47,111,237,.35)';
+          ripple.style.boxShadow = '0 0 0 0 rgba(47,111,237,.35)';
+          themeBtn.appendChild(ripple);
+          ripple.animate([
+            { transform: 'translate(-50%,-50%) scale(1)', opacity: 0.8 },
+            { transform: 'translate(-50%,-50%) scale(12)', opacity: 0 }
+          ], { duration: 500, easing: 'ease-out' }).onfinish = function(){ ripple.remove(); };
+          localStorage.setItem('eduboard-theme', body.classList.contains('theme-dark') ? 'dark' : 'light');
+          setIcon();
+        });
+        // Back to top button
+        var backBtn = document.createElement('button');
+        backBtn.id = 'backToTop';
+        backBtn.innerHTML = '<i class="fas fa-arrow-up"></i>';
+        document.body.appendChild(backBtn);
+        backBtn.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+        window.addEventListener('scroll', function(){
+          if (window.pageYOffset > 300) backBtn.classList.add('show'); else backBtn.classList.remove('show');
+        });
+    </script>
+</body>
+</html>
+
+

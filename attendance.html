@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>EduBoard – Attendance</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm sticky-top" aria-label="Top Navigation">
+            <a class="navbar-brand brand-logo font-weight-bold" href="index.html" aria-label="EduBoard home">
+                <span class="brand-mark" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span>
+                <span class="brand-text">EduBoard</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#topNavbarSupportedContent" aria-controls="topNavbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="topNavbarSupportedContent">
+                <ul class="navbar-nav mr-auto"></ul>
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item mr-3">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-secondary" type="button" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+                    </li>
+                    <li class="nav-item d-flex align-items-center">
+                        <img src="https://i.pravatar.cc/40?img=8" class="rounded-circle mr-2" alt="Student avatar" width="36" height="36">
+                        <span class="navbar-text font-weight-medium">Alex Johnson</span>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="dashboard-wrapper d-flex">
+        <nav class="sidebar bg-white border-right" aria-label="Sidebar Navigation">
+            <div class="sidebar-header d-flex align-items-center justify-content-between px-3 py-3 border-bottom">
+                <h2 class="h6 mb-0 text-secondary">Menu</h2>
+                <button class="btn btn-sm btn-outline-primary d-lg-none" type="button" data-toggle="collapse" data-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle sidebar">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="collapse d-lg-block" id="sidebarMenu">
+                <ul class="nav flex-column py-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-tachometer-alt mr-2"></i> Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="subjects.html"><i class="fas fa-book mr-2"></i> Subjects</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="attendance.html" aria-current="page"><i class="fas fa-user-check mr-2"></i> Attendance</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profile.html"><i class="fas fa-id-badge mr-2"></i> Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="settings.html"><i class="fas fa-cog mr-2"></i> Settings</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="content flex-fill" role="main">
+            <section class="container-fluid py-4">
+                <div class="row">
+                    <section class="col-lg-4 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body d-flex align-items-center">
+                                <div class="stat-icon bg-success-soft text-success mr-3"><i class="fas fa-user-check"></i></div>
+                                <div>
+                                    <h6 class="mb-1 text-muted">Overall Attendance</h6>
+                                    <div class="h3 mb-1">92%</div>
+                                    <small class="text-muted">Present: 112 • Excused: 5 • Absent: 4</small>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="col-lg-8 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-header bg-white d-flex align-items-center justify-content-between">
+                                <h5 class="mb-0">Attendance by Subject</h5>
+                            </div>
+                            <div class="card-body p-0">
+                                <div class="table-responsive">
+                                    <table class="table table-hover mb-0">
+                                        <thead class="thead-light">
+                                            <tr>
+                                                <th scope="col">Subject</th>
+                                                <th scope="col" style="width: 40%">Attendance</th>
+                                                <th scope="col">Present</th>
+                                                <th scope="col">Total</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <th scope="row">Data Structures</th>
+                                                <td>
+                                                    <div class="progress" style="height:10px"><div class="progress-bar bg-success" style="width: 95%"></div></div>
+                                                </td>
+                                                <td>38</td>
+                                                <td>40</td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">Operating Systems</th>
+                                                <td>
+                                                    <div class="progress" style="height:10px"><div class="progress-bar bg-success" style="width: 90%"></div></div>
+                                                </td>
+                                                <td>36</td>
+                                                <td>40</td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">Database Systems</th>
+                                                <td>
+                                                    <div class="progress" style="height:10px"><div class="progress-bar bg-info" style="width: 88%"></div></div>
+                                                </td>
+                                                <td>35</td>
+                                                <td>40</td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">Discrete Mathematics</th>
+                                                <td>
+                                                    <div class="progress" style="height:10px"><div class="progress-bar bg-warning" style="width: 85%"></div></div>
+                                                </td>
+                                                <td>34</td>
+                                                <td>40</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="row">
+                    <section class="col-lg-8 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-header bg-white d-flex align-items-center justify-content-between">
+                                <h5 class="mb-0">This Month</h5>
+                                <div class="attendance-legend">
+                                    <span class="legend"><span class="legend-dot bg-success"></span> Present</span>
+                                    <span class="legend"><span class="legend-dot bg-warning"></span> Excused</span>
+                                    <span class="legend"><span class="legend-dot bg-danger"></span> Absent</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div id="attCalendar" class="att-calendar"></div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="col-lg-4 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-header bg-white"><h5 class="mb-0">Recent Events</h5></div>
+                            <div class="card-body">
+                                <ul class="list-unstyled small mb-0">
+                                    <li class="media mb-3">
+                                        <span class="legend-dot bg-danger mr-2"></span>
+                                        <div class="media-body">Missed Networks quiz (Mon)</div>
+                                    </li>
+                                    <li class="media mb-3">
+                                        <span class="legend-dot bg-warning mr-2"></span>
+                                        <div class="media-body">Excused: Medical appointment (Fri)</div>
+                                    </li>
+                                    <li class="media">
+                                        <span class="legend-dot bg-success mr-2"></span>
+                                        <div class="media-body">On time: OS Lab (Today)</div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="py-4 text-center text-muted small">
+        <span>&copy; <span id="year"></span> EduBoard. All rights reserved.</span>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        var body = document.body;
+        var saved = localStorage.getItem('eduboard-theme');
+        if (saved === 'dark') { body.classList.add('theme-dark'); }
+        var themeBtn = document.getElementById('themeToggle');
+        if (saved === 'dark') themeBtn.classList.add('active');
+        function setIcon(){ var i = themeBtn.querySelector('i'); if (body.classList.contains('theme-dark')) { i.classList.remove('fa-sun'); i.classList.add('fa-moon'); } else { i.classList.remove('fa-moon'); i.classList.add('fa-sun'); }}
+        setIcon();
+        themeBtn.addEventListener('click', function(){
+            body.classList.toggle('theme-dark');
+            themeBtn.classList.toggle('active');
+            localStorage.setItem('eduboard-theme', body.classList.contains('theme-dark') ? 'dark' : 'light');
+            setIcon();
+        });
+        var backBtn = document.createElement('button'); backBtn.id='backToTop'; backBtn.innerHTML='<i class="fas fa-arrow-up"></i>'; document.body.appendChild(backBtn);
+        backBtn.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+        window.addEventListener('scroll', function(){ if (window.pageYOffset > 300) backBtn.classList.add('show'); else backBtn.classList.remove('show'); });
+
+        // Build a simple monthly calendar with random attendance states for demo
+        (function buildCalendar(){
+          var now = new Date();
+          var year = now.getFullYear();
+          var month = now.getMonth();
+          var first = new Date(year, month, 1);
+          var startDay = first.getDay();
+          var daysInMonth = new Date(year, month + 1, 0).getDate();
+          var container = document.getElementById('attCalendar');
+          // Week headers
+          ['S','M','T','W','T','F','S'].forEach(function(d){ var el=document.createElement('div'); el.className='att-day muted'; el.textContent=d; container.appendChild(el); });
+          // Leading blanks
+          for (var i=0;i<startDay;i++){ var e=document.createElement('div'); e.className='att-day muted'; e.textContent=''; container.appendChild(e);} 
+          for (var day=1; day<=daysInMonth; day++){
+            var cell = document.createElement('div');
+            cell.className = 'att-day';
+            cell.textContent = day;
+            // deterministic pseudo-random for demo
+            var r = (day*13 + startDay*7) % 100;
+            if (r < 6) cell.classList.add('absent');
+            else if (r < 14) cell.classList.add('excused');
+            else cell.classList.add('present');
+            container.appendChild(cell);
+          }
+        })();
+    </script>
+</body>
+</html>
+
+

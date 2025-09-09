@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>EduBoard – Settings</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm sticky-top" aria-label="Top Navigation">
+            <a class="navbar-brand brand-logo font-weight-bold" href="index.html" aria-label="EduBoard home">
+                <span class="brand-mark" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span>
+                <span class="brand-text">EduBoard</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#topNavbarSupportedContent" aria-controls="topNavbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="topNavbarSupportedContent">
+                <ul class="navbar-nav mr-auto"></ul>
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item mr-3">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-secondary" type="button" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+                    </li>
+                    <li class="nav-item d-flex align-items-center">
+                        <img src="https://i.pravatar.cc/40?img=8" class="rounded-circle mr-2" alt="Student avatar" width="36" height="36">
+                        <span class="navbar-text font-weight-medium">Alex Johnson</span>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="dashboard-wrapper d-flex">
+        <nav class="sidebar bg-white border-right" aria-label="Sidebar Navigation">
+            <div class="sidebar-header d-flex align-items-center justify-content-between px-3 py-3 border-bottom">
+                <h2 class="h6 mb-0 text-secondary">Menu</h2>
+                <button class="btn btn-sm btn-outline-primary d-lg-none" type="button" data-toggle="collapse" data-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle sidebar">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="collapse d-lg-block" id="sidebarMenu">
+                <ul class="nav flex-column py-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-tachometer-alt mr-2"></i> Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="subjects.html"><i class="fas fa-book mr-2"></i> Subjects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="attendance.html"><i class="fas fa-user-check mr-2"></i> Attendance</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profile.html"><i class="fas fa-id-badge mr-2"></i> Profile</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="settings.html" aria-current="page"><i class="fas fa-cog mr-2"></i> Settings</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="content flex-fill" role="main">
+            <section class="container-fluid py-4">
+                <div class="row">
+                    <section class="col-lg-6 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-header bg-white"><h5 class="mb-0">Appearance</h5></div>
+                            <div class="card-body">
+                                <div class="custom-control custom-switch mb-3">
+                                    <input type="checkbox" class="custom-control-input" id="darkModeSwitch">
+                                    <label class="custom-control-label" for="darkModeSwitch">Dark mode</label>
+                                </div>
+                                <div class="custom-control custom-switch">
+                                    <input type="checkbox" class="custom-control-input" id="compactSwitch">
+                                    <label class="custom-control-label" for="compactSwitch">Compact layout</label>
+                                </div>
+                                <hr>
+                                <div class="form-group mb-1">
+                                    <label for="accentSelect" class="mb-1">Accent color</label>
+                                    <select class="form-control" id="accentSelect">
+                                        <option value="blue">Blue (default)</option>
+                                        <option value="teal">Teal</option>
+                                        <option value="violet">Violet</option>
+                                        <option value="orange">Orange</option>
+                                    </select>
+                                    <small class="text-muted">Changes highlights like buttons and badges.</small>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="col-lg-6 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-header bg-white"><h5 class="mb-0">Notifications</h5></div>
+                            <div class="card-body">
+                                <div class="custom-control custom-switch mb-3">
+                                    <input type="checkbox" class="custom-control-input" id="emailNotif">
+                                    <label class="custom-control-label" for="emailNotif">Email updates</label>
+                                </div>
+                                <div class="custom-control custom-switch">
+                                    <input type="checkbox" class="custom-control-input" id="smsNotif">
+                                    <label class="custom-control-label" for="smsNotif">SMS alerts</label>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="row">
+                    <section class="col-lg-6 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-header bg-white"><h5 class="mb-0">Account</h5></div>
+                            <div class="card-body">
+                                <form>
+                                    <div class="form-row">
+                                        <div class="form-group col-md-6">
+                                            <label for="firstName">First name</label>
+                                            <input type="text" class="form-control" id="firstName" placeholder="Alex">
+                                        </div>
+                                        <div class="form-group col-md-6">
+                                            <label for="lastName">Last name</label>
+                                            <input type="text" class="form-control" id="lastName" placeholder="Johnson">
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="emailInput">Email</label>
+                                        <input type="email" class="form-control" id="emailInput" placeholder="alex.johnson@example.edu">
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group col-md-6">
+                                            <label for="password">New password</label>
+                                            <input type="password" class="form-control" id="password" placeholder="••••••••">
+                                        </div>
+                                        <div class="form-group col-md-6">
+                                            <label for="confirm">Confirm password</label>
+                                            <input type="password" class="form-control" id="confirm" placeholder="••••••••">
+                                        </div>
+                                    </div>
+                                    <button type="button" id="saveAccount" class="btn btn-primary">Save changes</button>
+                                    <small id="saveMsg" class="text-success ml-2 d-none">Saved!</small>
+                                </form>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="col-lg-6 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-header bg-white"><h5 class="mb-0">Privacy & Integrations</h5></div>
+                            <div class="card-body">
+                                <div class="custom-control custom-switch mb-3">
+                                    <input type="checkbox" class="custom-control-input" id="shareData">
+                                    <label class="custom-control-label" for="shareData">Share anonymized usage data</label>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="d-block mb-1">Calendar</label>
+                                    <button id="connectCalendar" class="btn btn-outline-primary btn-sm">Connect Google Calendar</button>
+                                    <small id="calendarStatus" class="text-muted ml-2">Not connected</small>
+                                </div>
+                                <hr>
+                                <div class="mb-2">
+                                    <label class="d-block mb-1">Export</label>
+                                    <button id="exportJson" class="btn btn-outline-secondary btn-sm">Export data (JSON)</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="py-4 text-center text-muted small">
+        <span>&copy; <span id="year"></span> EduBoard. All rights reserved.</span>
+    </footer>
+
+    
+</body>
+</html>
+
+

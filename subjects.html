@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>EduBoard – Subjects</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm sticky-top" aria-label="Top Navigation">
+            <a class="navbar-brand brand-logo font-weight-bold" href="index.html" aria-label="EduBoard home">
+                <span class="brand-mark" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span>
+                <span class="brand-text">EduBoard</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#topNavbarSupportedContent" aria-controls="topNavbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="topNavbarSupportedContent">
+                <ul class="navbar-nav mr-auto"></ul>
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item mr-3">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-secondary" type="button" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+                    </li>
+                    <li class="nav-item mr-3">
+                        <a class="nav-link" href="#" aria-label="Notifications"><i class="far fa-bell"></i></a>
+                    </li>
+                    <li class="nav-item d-flex align-items-center">
+                        <img src="https://i.pravatar.cc/40?img=8" class="rounded-circle mr-2" alt="Student avatar" width="36" height="36">
+                        <span class="navbar-text font-weight-medium">Alex Johnson</span>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="dashboard-wrapper d-flex">
+        <!-- Sidebar -->
+        <nav class="sidebar bg-white border-right" aria-label="Sidebar Navigation">
+            <div class="sidebar-header d-flex align-items-center justify-content-between px-3 py-3 border-bottom">
+                <h2 class="h6 mb-0 text-secondary">Menu</h2>
+                <button class="btn btn-sm btn-outline-primary d-lg-none" type="button" data-toggle="collapse" data-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle sidebar">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="collapse d-lg-block" id="sidebarMenu">
+                <ul class="nav flex-column py-2">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-tachometer-alt mr-2"></i> Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="subjects.html" aria-current="page"><i class="fas fa-book mr-2"></i> Subjects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="attendance.html"><i class="fas fa-user-check mr-2"></i> Attendance</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profile.html"><i class="fas fa-id-badge mr-2"></i> Profile</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="settings.html"><i class="fas fa-cog mr-2"></i> Settings</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="content flex-fill" role="main">
+            <section class="container-fluid py-4">
+                <div class="row">
+                    <div class="col-12 mb-3 d-flex align-items-center justify-content-between flex-wrap">
+                        <div class="d-flex align-items-center mb-2">
+                            <h4 class="mb-0 mr-3">Students & Subjects</h4>
+                            <small class="text-muted">Browse all students and enrolled subjects</small>
+                        </div>
+                        <div class="roster-search mb-2">
+                            <div class="search-pill">
+                                <i class="fas fa-search"></i>
+                                <input type="search" id="rosterSearch" placeholder="Search name, ID, subject..." aria-label="Search students" />
+                                <button id="clearSearch" title="Clear"><i class="fas fa-times"></i></button>
+                            </div>
+                            <span class="search-count"><span id="rosterCount">0</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Student Card 1 -->
+                    <div id="rosterGrid" class="w-100 d-flex flex-wrap">
+                    <article class="col-md-6 col-xl-4 mb-4 roster-card" data-name="Alex Johnson" data-id="CS19B045">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/80?img=8" class="rounded-circle mr-3" alt="Alex Johnson avatar" width="56" height="56">
+                                    <div class="media-body">
+                                        <h6 class="mb-0">Alex Johnson</h6>
+                                        <small class="text-muted">ID: CS19B045 • ABC Institute</small>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="badge badge-subject">Data Structures</span>
+                                    <span class="badge badge-subject">Operating Systems</span>
+                                    <span class="badge badge-subject">DBMS</span>
+                                    <span class="badge badge-subject">Discrete Math</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Student Card 5 -->
+                    <article class="col-md-6 col-xl-4 mb-4 roster-card" data-name="Sneha Kapoor" data-id="CS19B021">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/80?img=45" class="rounded-circle mr-3" alt="Sneha Kapoor avatar" width="56" height="56">
+                                    <div class="media-body">
+                                        <h6 class="mb-0">Sneha Kapoor</h6>
+                                        <small class="text-muted">ID: CS19B021 • ABC Institute</small>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="badge badge-subject">Algorithms</span>
+                                    <span class="badge badge-subject">Linear Algebra</span>
+                                    <span class="badge badge-subject">DBMS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Student Card 6 -->
+                    <article class="col-md-6 col-xl-4 mb-4 roster-card" data-name="Arjun Rao" data-id="CS19B058">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/80?img=14" class="rounded-circle mr-3" alt="Arjun Rao avatar" width="56" height="56">
+                                    <div class="media-body">
+                                        <h6 class="mb-0">Arjun Rao</h6>
+                                        <small class="text-muted">ID: CS19B058 • ABC Institute</small>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="badge badge-subject">Operating Systems</span>
+                                    <span class="badge badge-subject">Computer Networks</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Student Card 7 -->
+                    <article class="col-md-6 col-xl-4 mb-4 roster-card" data-name="Nikhil Sharma" data-id="CS19B012">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/80?img=3" class="rounded-circle mr-3" alt="Nikhil Sharma avatar" width="56" height="56">
+                                    <div class="media-body">
+                                        <h6 class="mb-0">Nikhil Sharma</h6>
+                                        <small class="text-muted">ID: CS19B012 • ABC Institute</small>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="badge badge-subject">Data Structures</span>
+                                    <span class="badge badge-subject">Probability</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Student Card 8 -->
+                    <article class="col-md-6 col-xl-4 mb-4 roster-card" data-name="Aisha Khan" data-id="CS19B061">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/80?img=47" class="rounded-circle mr-3" alt="Aisha Khan avatar" width="56" height="56">
+                                    <div class="media-body">
+                                        <h6 class="mb-0">Aisha Khan</h6>
+                                        <small class="text-muted">ID: CS19B061 • ABC Institute</small>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="badge badge-subject">DBMS</span>
+                                    <span class="badge badge-subject">Software Engineering</span>
+                                    <span class="badge badge-subject">Human-Computer Interaction</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Student Card 9 -->
+                    <article class="col-md-6 col-xl-4 mb-4 roster-card" data-name="Vikram Patel" data-id="CS19B018">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/80?img=16" class="rounded-circle mr-3" alt="Vikram Patel avatar" width="56" height="56">
+                                    <div class="media-body">
+                                        <h6 class="mb-0">Vikram Patel</h6>
+                                        <small class="text-muted">ID: CS19B018 • ABC Institute</small>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="badge badge-subject">Machine Learning</span>
+                                    <span class="badge badge-subject">Linear Algebra</span>
+                                    <span class="badge badge-subject">Probability</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Student Card 10 -->
+                    <article class="col-md-6 col-xl-4 mb-4 roster-card" data-name="Ananya Iyer" data-id="CS19B077">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/80?img=24" class="rounded-circle mr-3" alt="Ananya Iyer avatar" width="56" height="56">
+                                    <div class="media-body">
+                                        <h6 class="mb-0">Ananya Iyer</h6>
+                                        <small class="text-muted">ID: CS19B077 • ABC Institute</small>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="badge badge-subject">Cryptography</span>
+                                    <span class="badge badge-subject">Computer Networks</span>
+                                    <span class="badge badge-subject">Operating Systems</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Student Card 2 -->
+                    <article class="col-md-6 col-xl-4 mb-4 roster-card" data-name="Priya Menon" data-id="CS19B052">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/80?img=12" class="rounded-circle mr-3" alt="Priya Menon avatar" width="56" height="56">
+                                    <div class="media-body">
+                                        <h6 class="mb-0">Priya Menon</h6>
+                                        <small class="text-muted">ID: CS19B052 • ABC Institute</small>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="badge badge-subject">Computer Networks</span>
+                                    <span class="badge badge-subject">Operating Systems</span>
+                                    <span class="badge badge-subject">Probability</span>
+                                    <span class="badge badge-subject">DBMS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Student Card 3 -->
+                    <article class="col-md-6 col-xl-4 mb-4 roster-card" data-name="Rahul Verma" data-id="CS19B067">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/80?img=32" class="rounded-circle mr-3" alt="Rahul Verma avatar" width="56" height="56">
+                                    <div class="media-body">
+                                        <h6 class="mb-0">Rahul Verma</h6>
+                                        <small class="text-muted">ID: CS19B067 • ABC Institute</small>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="badge badge-subject">Data Structures</span>
+                                    <span class="badge badge-subject">Algorithms</span>
+                                    <span class="badge badge-subject">Discrete Math</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Student Card 4 -->
+                    <article class="col-md-6 col-xl-4 mb-4 roster-card" data-name="Meera Nair" data-id="CS19B033">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <div class="media align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/80?img=5" class="rounded-circle mr-3" alt="Meera Nair avatar" width="56" height="56">
+                                    <div class="media-body">
+                                        <h6 class="mb-0">Meera Nair</h6>
+                                        <small class="text-muted">ID: CS19B033 • ABC Institute</small>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="badge badge-subject">Operating Systems</span>
+                                    <span class="badge badge-subject">DBMS</span>
+                                    <span class="badge badge-subject">Computer Networks</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    </div>
+
+                    <!-- Empty state -->
+                    <div id="rosterEmpty" class="col-12 d-none">
+                        <div class="card shadow-sm">
+                            <div class="card-body text-center py-5">
+                                <div class="mb-3"><i class="far fa-frown fa-2x text-muted"></i></div>
+                                <h6 class="mb-1">No matches found</h6>
+                                <small class="text-muted">Try a different name, ID, or subject</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="py-4 text-center text-muted small">
+        <span>&copy; <span id="year"></span> EduBoard. All rights reserved.</span>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        // Theme toggle with persistence sync with index
+        var body = document.body;
+        var saved = localStorage.getItem('eduboard-theme');
+        if (saved === 'dark') { body.classList.add('theme-dark'); }
+        var themeBtn = document.getElementById('themeToggle');
+        if (saved === 'dark') themeBtn.classList.add('active');
+        var themeIcon = themeBtn.querySelector('i');
+        function setIcon() {
+            if (body.classList.contains('theme-dark')) {
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
+                themeBtn.setAttribute('aria-label','Switch to light mode');
+                themeBtn.setAttribute('title','Light mode');
+            } else {
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+                themeBtn.setAttribute('aria-label','Switch to dark mode');
+                themeBtn.setAttribute('title','Dark mode');
+            }
+        }
+        setIcon();
+        themeBtn.addEventListener('click', function(){
+            body.classList.toggle('theme-dark');
+            themeBtn.classList.toggle('active');
+            themeBtn.classList.add('toggle-pulse');
+            setTimeout(function(){ themeBtn.classList.remove('toggle-pulse'); }, 600);
+            var ripple = document.createElement('span');
+            ripple.style.position = 'absolute';
+            ripple.style.width = ripple.style.height = '6px';
+            ripple.style.left = '50%'; ripple.style.top = '50%';
+            ripple.style.transform = 'translate(-50%,-50%)';
+            ripple.style.borderRadius = '50%';
+            ripple.style.background = 'rgba(47,111,237,.35)';
+            themeBtn.appendChild(ripple);
+            ripple.animate([
+              { transform: 'translate(-50%,-50%) scale(1)', opacity: 0.8 },
+              { transform: 'translate(-50%,-50%) scale(12)', opacity: 0 }
+            ], { duration: 500, easing: 'ease-out' }).onfinish = function(){ ripple.remove(); };
+            localStorage.setItem('eduboard-theme', body.classList.contains('theme-dark') ? 'dark' : 'light');
+            setIcon();
+        });
+        // Back to top
+        var backBtn = document.createElement('button');
+        backBtn.id = 'backToTop';
+        backBtn.innerHTML = '<i class="fas fa-arrow-up"></i>';
+        document.body.appendChild(backBtn);
+        backBtn.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+        window.addEventListener('scroll', function(){
+          if (window.pageYOffset > 300) backBtn.classList.add('show'); else backBtn.classList.remove('show');
+        });
+        
+    </script>
+</body>
+</html>
+
+
